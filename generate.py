@@ -585,6 +585,14 @@ PRICING = {
 ),
 }
 
+PROMO = {
+"en": ("Also on Mac and Windows", "PixCuller", "Plug in your iPhone or Android phone and sort thousands of photos on a big screen: compare similar shots, keep the best, delete the rest.", "Discover PixCuller", "PixCuller on Mac: grid of photos to sort"),
+"fr": ("Aussi sur Mac et Windows", "PixCuller", "Branchez votre iPhone ou Android et triez des milliers de photos sur grand écran : comparez les photos similaires, gardez la meilleure, supprimez le reste.", "Découvrir PixCuller", "PixCuller sur Mac : grille de photos à trier"),
+"it": ("Anche su Mac e Windows", "PixCuller", "Collega il tuo iPhone o Android e ordina migliaia di foto su un grande schermo: confronta le foto simili, tieni la migliore, elimina il resto.", "Scopri PixCuller", "PixCuller su Mac: griglia di foto da ordinare"),
+"de": ("Auch für Mac und Windows", "PixCuller", "Schließe dein iPhone oder Android an und sortiere Tausende Fotos auf dem großen Bildschirm: ähnliche Bilder vergleichen, das beste behalten, den Rest löschen.", "PixCuller entdecken", "PixCuller auf dem Mac: Fotoraster zum Sortieren"),
+"es": ("También en Mac y Windows", "PixCuller", "Conecta tu iPhone o Android y ordena miles de fotos en una pantalla grande: compara las parecidas, conserva la mejor y elimina el resto.", "Descubrir PixCuller", "PixCuller en Mac: cuadrícula de fotos para ordenar"),
+}
+
 def render_pricing(lang):
     """Pricing section shared by the iOS and desktop pages; empty until SHOW_PRICING is turned on."""
     if not SHOW_PRICING:
@@ -661,14 +669,21 @@ def render_index(lang):
         <a class="btn btn-primary" href="{store_link(f'site-{lang}-home')}" target="_blank" rel="noopener">{d['cta_store']}</a>
         <a class="btn btn-primary" href="{play_link(f'site-{lang}-home')}" target="_blank" rel="noopener">{d['cta_play']}</a>
       </div>
-      <p style="margin-top:20px; font-size:14px;">
-        <a href="{cross_url(lang)}">{d['cta_desktop_link']}</a>
-      </p>
 
       <div class="phone-frame">
         <img src="{a(f'assets/screenshots/tripsweep-mytrips-{lang}.webp')}" width="500" height="1087" alt="{d['hero_alt']}" />
       </div>
     </section>
+
+    <a class="desktop-promo" href="{cross_url(lang)}">
+      <img src="{a(f'assets/screenshots/pixculler-grid-{lang}-dark.webp')}" width="1800" height="1205" alt="{PROMO[lang][4]}" loading="lazy" />
+      <div class="desktop-promo-text">
+        <span class="desktop-promo-kicker">{PROMO[lang][0]}</span>
+        <h2>{PROMO[lang][1]}</h2>
+        <p>{PROMO[lang][2]}</p>
+        <span class="btn btn-primary">{PROMO[lang][3]} →</span>
+      </div>
+    </a>
 
     <section id="apercu">
       <h2>{d['preview_h2']}</h2>
