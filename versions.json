@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "apps": {
     "ios": {
       "version": "1.5.5",
@@ -11,11 +11,13 @@
       "url": "https://play.google.com/store/apps/details?id=com.tripsweep.app"
     },
     "desktop": {
-      "version": "1.14.0",
+      "version": "1.15.0",
       "url": "https://pixculler.idealy.ch/",
       "downloads": {
         "mac": "https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Desktop.zip",
-        "windows": "https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-x64.zip"
+        "mac-x64": "https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Desktop-Intel.zip",
+        "windows": "https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-x64.zip",
+        "windows-arm64": "https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-arm64.zip"
       },
       "windowsStore": {
         "version": "1.11.1.0",
