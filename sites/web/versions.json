@@ -15,7 +15,6 @@
       "url": "https://pixculler.idealy.ch/",
       "downloads": {
         "mac": "https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Desktop.zip",
-        "mac-x64": "https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Desktop-Intel.zip",
         "windows": "https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-x64.zip",
         "windows-arm64": "https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-arm64.zip"
       },
