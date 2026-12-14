@@ -5,7 +5,7 @@ BLOG_UI = dict(
     nav="Blog", privacy="Privacy", more="Continua a leggere",
     cta_store="📱 Scarica TripSweep su App Store",
     cta_play="🤖 Scarica TripSweep su Google Play",
-    cross_label={"tripsweep": "App desktop", "pixculler": "App mobile"},
+    cross_label={"tripsweep": "PixCuller", "pixculler": "App mobile"},
     twin_android="Usi un telefono Android? Leggi la guida per Android:",
     twin_iphone="Usi un iPhone? Leggi la guida per iPhone:",
     index={

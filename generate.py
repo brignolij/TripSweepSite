@@ -158,7 +158,7 @@ INDEX = {
 "en": dict(
     title="TripSweep — photo cleaner for duplicate and similar photos",
     desc="Sort photos by trip or by type — duplicates, similar and blurry shots, screenshots, large videos — and free up gigabytes on iPhone or Android.",
-    nav_desktop="Desktop app", nav_features="Features", nav_privacy_anchor="Privacy", nav_privacy="Privacy Policy",
+    nav_desktop="PixCuller", nav_features="Features", nav_privacy_anchor="Privacy", nav_privacy="Privacy Policy",
     h1="Finally, an easy way to clear out your photo library",
     subtitle="TripSweep groups your photos and videos by trip (or by event and month when they have no location), shows what's taking up space, and sorts out what you don't need — identical copies, similar and blurry photos, screenshots, large videos. Keep the best shot, delete the rest, without ever sending your photos anywhere.",
     cta_store="📱 Download on the App Store",
@@ -195,7 +195,7 @@ INDEX = {
 "fr": dict(
     title="TripSweep — supprimez doublons et photos similaires",
     desc="Triez vos photos par séjour ou par type — doublons, photos similaires et floues, captures, grosses vidéos — et libérez des gigaoctets. 100 % sur l'appareil.",
-    nav_desktop="Application de bureau", nav_features="Fonctionnalités", nav_privacy_anchor="Confidentialité", nav_privacy="Politique de confidentialité",
+    nav_desktop="PixCuller", nav_features="Fonctionnalités", nav_privacy_anchor="Confidentialité", nav_privacy="Politique de confidentialité",
     h1="Enfin un moyen simple de faire le tri dans votre photothèque",
     subtitle="TripSweep regroupe vos photos et vidéos par séjour (ou par événement et par mois quand elles n'ont pas de position), montre ce qui prend de la place et repère ce dont vous n'avez pas besoin : copies identiques, photos similaires et floues, captures d'écran, grosses vidéos. Gardez la meilleure prise, supprimez le reste, sans jamais envoyer vos photos où que ce soit.",
     cta_store="📱 Télécharger sur l'App Store",
@@ -232,7 +232,7 @@ INDEX = {
 "it": dict(
     title="TripSweep — pulizia foto: duplicati e foto simili",
     desc="Ordina le foto per soggiorno o per tipo — duplicati, foto simili e sfocate, screenshot, video pesanti — e libera gigabyte. 100% sul dispositivo.",
-    nav_desktop="App desktop", nav_features="Funzionalità", nav_privacy_anchor="Privacy", nav_privacy="Informativa sulla privacy",
+    nav_desktop="PixCuller", nav_features="Funzionalità", nav_privacy_anchor="Privacy", nav_privacy="Informativa sulla privacy",
     h1="Finalmente un modo semplice per fare ordine nella tua libreria foto",
     subtitle="TripSweep raggruppa le tue foto e i tuoi video per soggiorno (o per evento e per mese quando non hanno una posizione), mostra cosa occupa spazio e individua ciò che non ti serve: copie identiche, foto simili e sfocate, screenshot, video pesanti. Tieni lo scatto migliore ed elimina il resto, senza mai inviare le tue foto da nessuna parte.",
     cta_store="📱 Scarica su App Store",
@@ -269,7 +269,7 @@ INDEX = {
 "de": dict(
     title="TripSweep — Fotos aufräumen: Duplikate und ähnliche Fotos",
     desc="Sortiere Fotos nach Reise oder Typ — Duplikate, ähnliche und unscharfe Fotos, Bildschirmfotos, große Videos — und gib Gigabytes frei. 100 % auf dem Gerät.",
-    nav_desktop="Desktop-App", nav_features="Funktionen", nav_privacy_anchor="Datenschutz", nav_privacy="Datenschutzerklärung",
+    nav_desktop="PixCuller", nav_features="Funktionen", nav_privacy_anchor="Datenschutz", nav_privacy="Datenschutzerklärung",
     h1="Endlich ein einfacher Weg, deine Fotomediathek aufzuräumen",
     subtitle="TripSweep gruppiert deine Fotos und Videos nach Reise (oder nach Ereignis und Monat, wenn sie keinen Standort haben), zeigt, was Platz braucht, und findet, was du nicht brauchst: identische Kopien, ähnliche und unscharfe Fotos, Bildschirmfotos, große Videos. Behalte das beste Foto, lösche den Rest – ohne deine Fotos jemals irgendwohin zu senden.",
     cta_store="📱 Im App Store laden",
@@ -306,7 +306,7 @@ INDEX = {
 "es": dict(
     title="TripSweep — limpiador de fotos: duplicados y fotos similares",
     desc="Ordena tus fotos por viaje o por tipo — duplicados, fotos similares y borrosas, capturas, vídeos grandes — y libera gigas. 100 % en el dispositivo.",
-    nav_desktop="Aplicación de escritorio", nav_features="Funciones", nav_privacy_anchor="Privacidad", nav_privacy="Política de privacidad",
+    nav_desktop="PixCuller", nav_features="Funciones", nav_privacy_anchor="Privacidad", nav_privacy="Política de privacidad",
     h1="Por fin, una forma sencilla de ordenar tu fototeca",
     subtitle="TripSweep agrupa tus fotos y vídeos por viaje (o por evento y por mes cuando no tienen ubicación), muestra qué ocupa espacio y detecta lo que no necesitas: copias idénticas, fotos similares y borrosas, capturas de pantalla, vídeos grandes. Quédate con la mejor toma, elimina el resto, sin enviar nunca tus fotos a ningún sitio.",
     cta_store="📱 Descargar en el App Store",
@@ -849,7 +849,7 @@ FAQ_TRIPSWEEP = {
 "en": dict(
     title="TripSweep FAQ — iPhone storage, duplicate and similar photos",
     desc="How to free up space on your iPhone, find duplicate and similar photos, clean up old trips and recover deleted photos — answers about TripSweep, 100% on-device.",
-    nav_home="iOS app", nav_desktop="Desktop app",
+    nav_home="iOS app", nav_desktop="PixCuller",
     h1="Questions and answers",
     intro="How to free up space on your iPhone, sort duplicates and similar photos, and what TripSweep does (and never does) with your photos.",
     cta_store="📱 Download on the App Store",
@@ -877,7 +877,7 @@ FAQ_TRIPSWEEP = {
 "fr": dict(
     title="FAQ TripSweep — espace iPhone, doublons et photos similaires",
     desc="Libérer de l'espace sur iPhone, trouver doublons et photos similaires, trier vos voyages, récupérer une photo supprimée : les réponses sur TripSweep.",
-    nav_home="Application iOS", nav_desktop="Application de bureau",
+    nav_home="Application iOS", nav_desktop="PixCuller",
     h1="Questions et réponses",
     intro="Comment libérer de l'espace sur votre iPhone, trier les doublons et les photos similaires, et ce que TripSweep fait (et ne fait jamais) de vos photos.",
     cta_store="📱 Télécharger sur l'App Store",
@@ -905,7 +905,7 @@ FAQ_TRIPSWEEP = {
 "it": dict(
     title="FAQ TripSweep — spazio su iPhone, foto doppie e simili",
     desc="Liberare spazio su iPhone, trovare foto doppie e simili, riordinare i viaggi e recuperare una foto eliminata: le risposte su TripSweep, 100% sul dispositivo.",
-    nav_home="App iOS", nav_desktop="App desktop",
+    nav_home="App iOS", nav_desktop="PixCuller",
     h1="Domande e risposte",
     intro="Come liberare spazio sul tuo iPhone, ordinare doppioni e foto simili, e cosa fa (e non fa mai) TripSweep con le tue foto.",
     cta_store="📱 Scarica su App Store",
@@ -933,7 +933,7 @@ FAQ_TRIPSWEEP = {
 "de": dict(
     title="TripSweep FAQ — iPhone-Speicher, doppelte und ähnliche Fotos",
     desc="iPhone-Speicher freigeben, doppelte und ähnliche Fotos finden, alte Reisen aufräumen, gelöschte Fotos zurückholen: Antworten zu TripSweep.",
-    nav_home="iOS-App", nav_desktop="Desktop-App",
+    nav_home="iOS-App", nav_desktop="PixCuller",
     h1="Fragen und Antworten",
     intro="Wie du Speicher auf dem iPhone freigibst, Duplikate und ähnliche Fotos sortierst, und was TripSweep mit deinen Fotos macht (und nie macht).",
     cta_store="📱 Im App Store laden",
@@ -961,7 +961,7 @@ FAQ_TRIPSWEEP = {
 "es": dict(
     title="FAQ de TripSweep — espacio en el iPhone y fotos duplicadas",
     desc="Liberar espacio en el iPhone, encontrar fotos duplicadas y similares, ordenar viajes y recuperar una foto eliminada: respuestas sobre TripSweep.",
-    nav_home="Aplicación iOS", nav_desktop="Aplicación de escritorio",
+    nav_home="Aplicación iOS", nav_desktop="PixCuller",
     h1="Preguntas y respuestas",
     intro="Cómo liberar espacio en tu iPhone, ordenar duplicados y fotos similares, y qué hace (y nunca hace) TripSweep con tus fotos.",
     cta_store="📱 Descargar en el App Store",
