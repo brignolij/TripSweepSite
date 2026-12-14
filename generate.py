@@ -190,7 +190,7 @@ INDEX = {
     privacy_p="TripSweep never collects, sends, or shares any of your photos, videos, or location data. All processing — including place recognition — happens locally on your iPhone.",
     privacy_btn="Read the full privacy policy",
     footer_copy="© 2026 TripSweep. Developed by Jeffrey Brignoli.",
-    footer_desktop="Desktop app", footer_privacy="Privacy", footer_kofi="Ko-fi", footer_github="GitHub",
+    footer_desktop="PixCuller (Mac and Windows)", footer_privacy="Privacy", footer_kofi="Ko-fi", footer_github="GitHub",
 ),
 "fr": dict(
     title="TripSweep — supprimez doublons et photos similaires",
@@ -227,7 +227,7 @@ INDEX = {
     privacy_p="TripSweep ne collecte, n'envoie et ne partage aucune de vos photos, vidéos ou données de localisation. Tout le traitement — reconnaissance de lieux incluse — se fait localement sur votre iPhone.",
     privacy_btn="Lire la politique de confidentialité complète",
     footer_copy="© 2026 TripSweep. Développé par Jeffrey Brignoli.",
-    footer_desktop="Application de bureau", footer_privacy="Confidentialité", footer_kofi="Ko-fi", footer_github="GitHub",
+    footer_desktop="PixCuller (Mac et Windows)", footer_privacy="Confidentialité", footer_kofi="Ko-fi", footer_github="GitHub",
 ),
 "it": dict(
     title="TripSweep — pulizia foto: duplicati e foto simili",
@@ -264,7 +264,7 @@ INDEX = {
     privacy_p="TripSweep non raccoglie, invia o condivide mai le tue foto, i tuoi video o i tuoi dati di posizione. Tutta l'elaborazione — incluso il riconoscimento dei luoghi — avviene localmente sul tuo iPhone.",
     privacy_btn="Leggi l'informativa sulla privacy completa",
     footer_copy="© 2026 TripSweep. Sviluppato da Jeffrey Brignoli.",
-    footer_desktop="App desktop", footer_privacy="Privacy", footer_kofi="Ko-fi", footer_github="GitHub",
+    footer_desktop="PixCuller (Mac e Windows)", footer_privacy="Privacy", footer_kofi="Ko-fi", footer_github="GitHub",
 ),
 "de": dict(
     title="TripSweep — Fotos aufräumen: Duplikate und ähnliche Fotos",
@@ -301,7 +301,7 @@ INDEX = {
     privacy_p="TripSweep sammelt, sendet oder teilt niemals deine Fotos, Videos oder Standortdaten. Die gesamte Verarbeitung — einschließlich der Ortserkennung — erfolgt lokal auf deinem iPhone.",
     privacy_btn="Vollständige Datenschutzerklärung lesen",
     footer_copy="© 2026 TripSweep. Entwickelt von Jeffrey Brignoli.",
-    footer_desktop="Desktop-App", footer_privacy="Datenschutz", footer_kofi="Ko-fi", footer_github="GitHub",
+    footer_desktop="PixCuller (Mac und Windows)", footer_privacy="Datenschutz", footer_kofi="Ko-fi", footer_github="GitHub",
 ),
 "es": dict(
     title="TripSweep — limpiador de fotos: duplicados y fotos similares",
@@ -338,7 +338,7 @@ INDEX = {
     privacy_p="TripSweep nunca recopila, envía ni comparte tus fotos, vídeos o datos de ubicación. Todo el procesamiento — incluido el reconocimiento de lugares — se realiza localmente en tu iPhone.",
     privacy_btn="Leer la política de privacidad completa",
     footer_copy="© 2026 TripSweep. Desarrollado por Jeffrey Brignoli.",
-    footer_desktop="Aplicación de escritorio", footer_privacy="Privacidad", footer_kofi="Ko-fi", footer_github="GitHub",
+    footer_desktop="PixCuller (Mac y Windows)", footer_privacy="Privacidad", footer_kofi="Ko-fi", footer_github="GitHub",
 ),
 }
 
