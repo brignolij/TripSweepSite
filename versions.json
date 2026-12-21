@@ -19,7 +19,7 @@
         "windows-arm64": "https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-arm64.zip"
       },
       "windowsStore": {
-        "version": "1.11.1.0",
+        "version": "1.18.0.0",
         "url": "https://apps.microsoft.com/detail/9N6WV393B3PL"
       }
     }
