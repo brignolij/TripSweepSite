@@ -98,11 +98,11 @@ dans les deux dépôts. Les releases PixCuller de ce dépôt restent en place (`
 ### Anciennes adresses PixCuller
 
 Les pages PixCuller (`desktop.html`, `desktop-faq.html`, `desktop-blog*.html`, dans les 5 langues) sont remplacées
-par de petites pages de redirection (`meta refresh` + `canonical` + `noindex` + lien visible) générées par
+par de petites pages de redirection (`meta refresh` + `canonical` + lien visible, sans `noindex`) générées par
 `write_moved()` depuis la liste figée `PIXCULLER_MOVED`. Elles ne sont ni dans `sitemap.xml` ni dans `llms.txt`.
 Table complète ancienne → nouvelle adresse : `README.md` du dépôt PixCullerSite. En bref : `/desktop.html` →
 `https://pixculler.idealy.ch/`, `/desktop-faq.html` → `/faq.html`, `/desktop-blog.html` → `/blog.html`,
-`/desktop-blog-<slug>.html` → `/blog-<slug>.html` (et pareil sous `/fr/ /it/ /de/ /es/`).
+`/desktop-blog-<slug>.html` → le guide qui a repris son texte (et pareil sous `/fr/ /it/ /de/ /es/`).
 
 `privacy.html` n'est pas redirigée : c'est la politique de TripSweep, qui décrit encore PixCuller (les PixCuller
 installés et la fiche Microsoft Store y renvoient). PixCuller a la sienne sur `https://pixculler.idealy.ch/privacy.html`.

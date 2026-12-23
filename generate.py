@@ -1344,14 +1344,23 @@ def build():
 
 # PixCuller's pages used to live here as desktop*.html; they moved to PixCuller's own site without the prefix.
 # GitHub Pages cannot redirect on the server, so each old address keeps a tiny page that sends visitors (and search
-# engines, through the canonical) to the new one. Frozen list: never add to it.
-PIXCULLER_MOVED_SLUGS = [
-    "sort-iphone-photos-on-mac", "sort-iphone-photos-on-pc", "sort-photos-on-computer", "free-up-iphone-from-mac-or-pc",
-    "compare-similar-photos-keep-the-best", "find-duplicate-photos-on-mac", "find-duplicate-photos-on-windows",
-    "sort-photo-folder-external-drive", "sort-android-photos-on-mac", "sort-android-photos-on-pc", "free-up-android-from-mac-or-pc",
-]
+# engines, through the canonical) to the new one. Frozen list of old addresses: never add to it. Old slug -> guide that
+# holds its text today, so there is a single hop: follow MERGED_SLUGS in PixCullerSite's generate.py when guides merge.
+PIXCULLER_MOVED_SLUGS = {
+    "sort-iphone-photos-on-mac": "sort-iphone-photos-on-mac-or-pc",
+    "sort-iphone-photos-on-pc": "sort-iphone-photos-on-mac-or-pc",
+    "free-up-iphone-from-mac-or-pc": "sort-iphone-photos-on-mac-or-pc",
+    "sort-android-photos-on-mac": "sort-android-photos-on-mac-or-pc",
+    "sort-android-photos-on-pc": "sort-android-photos-on-mac-or-pc",
+    "free-up-android-from-mac-or-pc": "sort-android-photos-on-mac-or-pc",
+    "find-duplicate-photos-on-mac": "find-duplicate-photos-on-mac-or-windows",
+    "find-duplicate-photos-on-windows": "find-duplicate-photos-on-mac-or-windows",
+    "compare-similar-photos-keep-the-best": "find-duplicate-photos-on-mac-or-windows",
+    "sort-photo-folder-external-drive": "sort-photo-folder-external-drive",
+    "sort-photos-on-computer": "sort-photo-folder-external-drive",
+}
 PIXCULLER_MOVED = {"desktop.html": "", "desktop-faq.html": "faq.html", "desktop-blog.html": "blog.html",
-                   **{f"desktop-blog-{s}.html": f"blog-{s}.html" for s in PIXCULLER_MOVED_SLUGS}}
+                   **{f"desktop-blog-{old}.html": f"blog-{new}.html" for old, new in PIXCULLER_MOVED_SLUGS.items()}}
 MOVED_TEXT = {"en": "PixCuller has moved to", "fr": "PixCuller a déménagé sur", "it": "PixCuller si è trasferito su",
               "de": "PixCuller ist umgezogen nach", "es": "PixCuller se ha mudado a"}
 
